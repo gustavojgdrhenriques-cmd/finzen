@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinZen — Crie sua conta</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tailwind.config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="bg-ink text-slate-200 antialiased">
+
+<div class="min-h-screen p-3 sm:p-5 lg:p-6 grid place-items-center">
+  <div class="w-full max-w-5xl bg-panel rounded-3xl border border-stroke overflow-hidden shadow-2xl grid md:grid-cols-2 fade-up">
+
+    <!-- Coluna esquerda: marca + benefícios -->
+    <div class="bg-ink/50 p-8 lg:p-10 flex flex-col">
+      <div class="flex items-center gap-3 mb-10">
+        <div class="h-12 w-12 rounded-xl bg-mint grid place-items-center font-display font-bold text-ink">FZ</div>
+        <div>
+          <p class="font-display text-xl font-semibold text-white">FinZen</p>
+          <p class="text-xs text-muted">Seu guardião financeiro</p>
+        </div>
+      </div>
+
+      <div class="space-y-3 flex-1">
+        <div class="flex items-start gap-3 p-4 rounded-xl bg-card border border-stroke">
+          <span class="text-mint text-lg">⚡</span>
+          <div>
+            <p class="font-medium text-white text-sm">Análise instantânea</p>
+            <p class="text-xs text-muted">Resultado em menos de 3 segundos</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 p-4 rounded-xl bg-card border border-stroke">
+          <span class="text-mint text-lg">💬</span>
+          <div>
+            <p class="font-medium text-white text-sm">IA anti-impulso</p>
+            <p class="text-xs text-muted">Veredicto honesto com linguagem jovem</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 p-4 rounded-xl bg-card border border-stroke">
+          <span class="text-mint text-lg">📊</span>
+          <div>
+            <p class="font-medium text-white text-sm">Custo real</p>
+            <p class="text-xs text-muted">Veja o quanto vai pagar com juros</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 p-4 rounded-xl bg-card border border-stroke">
+          <span class="text-mint text-lg">⏱️</span>
+          <div>
+            <p class="font-medium text-white text-sm">Timer Zen</p>
+            <p class="text-xs text-muted">Pausa anti-arrependimento de 10 min</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-xs text-muted mt-8">● ● ● 3.200+ usuários cadastrados</p>
+    </div>
+
+    <!-- Coluna direita: formulário -->
+    <div class="p-8 lg:p-10">
+      <h1 class="font-display text-3xl font-semibold text-white">Crie sua conta grátis</h1>
+      <p class="text-sm text-muted mt-1">Comece a controlar seus impulsos hoje mesmo</p>
+
+      <div class="grid grid-cols-2 gap-3 mt-6">
+        <button class="rounded-lg border border-stroke bg-card py-2.5 text-sm hover:border-mint/50 transition">G&nbsp; Entrar com Google</button>
+        <button class="rounded-lg border border-stroke bg-card py-2.5 text-sm hover:border-mint/50 transition"> Entrar com Apple</button>
+      </div>
+
+      <div class="flex items-center gap-3 my-6 text-xs text-muted">
+        <span class="h-px flex-1 bg-stroke"></span> ou cadastre com email <span class="h-px flex-1 bg-stroke"></span>
+      </div>
+
+      <form id="cadastro-form" class="space-y-4" novalidate>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="text-[11px] tracking-wider font-semibold text-muted uppercase">Nome</label>
+            <input type="text" value="João Pedro" class="mt-1 w-full rounded-lg bg-card border border-stroke px-3 py-2.5 text-sm text-white focus:border-mint focus:outline-none transition">
+          </div>
+          <div>
+            <label class="text-[11px] tracking-wider font-semibold text-muted uppercase">Sobrenome</label>
+            <input type="text" value="da Silva" class="mt-1 w-full rounded-lg bg-card border border-stroke px-3 py-2.5 text-sm text-white focus:border-mint focus:outline-none transition">
+          </div>
+        </div>
+        <div>
+          <label class="text-[11px] tracking-wider font-semibold text-muted uppercase">Email</label>
+          <input type="email" value="joao@email.com" class="mt-1 w-full rounded-lg bg-card border border-mint/50 px-3 py-2.5 text-sm text-white focus:border-mint focus:outline-none transition">
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="text-[11px] tracking-wider font-semibold text-muted uppercase">Senha</label>
+            <input type="password" value="12345678" class="mt-1 w-full rounded-lg bg-card border border-stroke px-3 py-2.5 text-sm text-white focus:border-mint focus:outline-none transition">
+          </div>
+          <div>
+            <label class="text-[11px] tracking-wider font-semibold text-muted uppercase">Confirmar senha</label>
+            <input type="password" value="12345678" class="mt-1 w-full rounded-lg bg-card border border-stroke px-3 py-2.5 text-sm text-white focus:border-mint focus:outline-none transition">
+          </div>
+        </div>
+        <div>
+          <label class="text-[11px] tracking-wider font-semibold text-muted uppercase">Renda mensal (opcional)</label>
+          <input type="text" placeholder="R$ 0,00  — calibra sua análise" class="mt-1 w-full rounded-lg bg-card border border-stroke px-3 py-2.5 text-sm text-white placeholder-muted focus:border-mint focus:outline-none transition">
+        </div>
+
+        <label class="flex items-center gap-2 text-xs text-muted">
+          <input type="checkbox" checked class="accent-mint">
+          Concordo com os <a href="#" class="text-mint">Termos de Uso</a> e a <a href="#" class="text-mint">Política de Privacidade</a>
+        </label>
+
+        <button type="submit" class="w-full rounded-xl bg-mint py-3 font-semibold text-ink hover:brightness-105 transition">
+          Criar conta grátis →
+        </button>
+        <p class="text-center text-sm text-muted">Já tem conta? <a href="dashboard.html" class="text-mint">Faça login</a></p>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+<script>
+  document.getElementById('cadastro-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    window.location.href = 'dashboard.html';
+  });
+</script>
+</body>
+</html>

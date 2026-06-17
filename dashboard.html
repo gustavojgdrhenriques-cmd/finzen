@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinZen — Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tailwind.config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="bg-ink text-slate-200 antialiased" data-page="dashboard">
+
+<div class="min-h-screen p-3 sm:p-5 lg:p-6">
+  <div class="mx-auto max-w-7xl bg-panel rounded-3xl border border-stroke overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+
+    <div id="sidebar-mount"></div>
+
+    <main class="flex-1 min-w-0">
+      <header class="px-6 lg:px-8 py-6 border-b border-stroke flex items-start justify-between gap-4">
+        <div>
+          <h1 class="font-display text-2xl font-semibold text-white">Dashboard</h1>
+          <p class="text-sm text-muted mt-0.5">Visão geral das suas finanças — Abril 2025</p>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <button aria-label="Notificações" class="h-9 w-9 rounded-full bg-card border border-stroke grid place-items-center text-muted hover:text-slate-200 transition">
+            <span class="block h-2 w-2 rounded-full bg-muted"></span>
+          </button>
+          <div class="h-9 w-9 rounded-full bg-mint grid place-items-center text-xs font-semibold text-ink">JP</div>
+        </div>
+      </header>
+
+      <div class="p-6 lg:p-8 space-y-6 fade-up">
+
+        <!-- KPIs -->
+        <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-4">
+          <div class="rounded-2xl bg-card border border-mint/40 p-5">
+            <p class="text-[11px] tracking-wider font-semibold text-muted uppercase">Saldo disponível</p>
+            <p class="font-display text-3xl font-bold text-white mt-2">R$ 3.240</p>
+            <p class="text-xs text-mint mt-1">↑ 12% este mês</p>
+          </div>
+          <div class="rounded-2xl bg-card border border-stroke p-5">
+            <p class="text-[11px] tracking-wider font-semibold text-muted uppercase">Gastos do mês</p>
+            <p class="font-display text-3xl font-bold text-white mt-2">R$ 1.890</p>
+            <p class="text-xs text-coral mt-1">↓ 8% vs março</p>
+          </div>
+          <div class="rounded-2xl bg-card border border-amber/40 p-5">
+            <p class="text-[11px] tracking-wider font-semibold text-muted uppercase">Parcelas ativas</p>
+            <p class="font-display text-2xl font-bold text-white mt-2">R$ 780/mês</p>
+            <p class="text-xs text-muted mt-1">4 compras ativas</p>
+          </div>
+          <div class="rounded-2xl bg-card border border-mint/40 p-5">
+            <p class="text-[11px] tracking-wider font-semibold text-muted uppercase">Score Zen</p>
+            <p class="font-display text-3xl font-bold text-mint mt-2">78 / 100</p>
+            <p class="text-xs text-muted mt-1">Bom controle!</p>
+          </div>
+        </div>
+
+        <!-- Gráfico + Consultas recentes -->
+        <div class="grid lg:grid-cols-3 gap-6">
+          <section class="lg:col-span-2 rounded-2xl bg-card border border-stroke p-6">
+            <p class="font-display font-semibold text-white mb-5">Gastos x Receita — últimos 6 meses</p>
+            <div class="flex items-end justify-between gap-3 h-44">
+              <!-- cada mês: receita (mint) + gastos (coral) -->
+              <div class="flex-1 flex items-end justify-center gap-1 h-full">
+                <div class="w-3 rounded-t bg-mint" style="height:78%"></div>
+                <div class="w-3 rounded-t bg-coral" style="height:60%"></div>
+              </div>
+              <div class="flex-1 flex items-end justify-center gap-1 h-full">
+                <div class="w-3 rounded-t bg-mint" style="height:88%"></div>
+                <div class="w-3 rounded-t bg-coral" style="height:72%"></div>
+              </div>
+              <div class="flex-1 flex items-end justify-center gap-1 h-full">
+                <div class="w-3 rounded-t bg-mint" style="height:95%"></div>
+                <div class="w-3 rounded-t bg-coral" style="height:50%"></div>
+              </div>
+              <div class="flex-1 flex items-end justify-center gap-1 h-full">
+                <div class="w-3 rounded-t bg-mint" style="height:70%"></div>
+                <div class="w-3 rounded-t bg-coral" style="height:64%"></div>
+              </div>
+              <div class="flex-1 flex items-end justify-center gap-1 h-full">
+                <div class="w-3 rounded-t bg-mint" style="height:82%"></div>
+                <div class="w-3 rounded-t bg-coral" style="height:40%"></div>
+              </div>
+              <div class="flex-1 flex items-end justify-center gap-1 h-full">
+                <div class="w-3 rounded-t bg-mint" style="height:90%"></div>
+                <div class="w-3 rounded-t bg-coral" style="height:55%"></div>
+              </div>
+            </div>
+            <div class="flex justify-between text-[11px] text-muted mt-2 px-1">
+              <span>Nov</span><span>Dez</span><span>Jan</span><span>Fev</span><span>Mar</span><span>Abr</span>
+            </div>
+            <div class="flex gap-5 mt-4 text-xs">
+              <span class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-sm bg-mint"></span> Receita</span>
+              <span class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-sm bg-coral"></span> Gastos</span>
+            </div>
+          </section>
+
+          <section class="rounded-2xl bg-card border border-stroke p-6">
+            <p class="font-display font-semibold text-white mb-4">Consultas recentes</p>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-center justify-between">
+                <span class="flex items-center gap-3"><span class="h-6 w-6 rounded-full bg-coral/20 text-coral grid place-items-center text-xs">✕</span> Nike Air Max 90</span>
+                <span class="text-coral">R$ 599</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span class="flex items-center gap-3"><span class="h-6 w-6 rounded-full bg-mint/20 text-mint grid place-items-center text-xs">✓</span> iPhone Capa</span>
+                <span class="text-mint">R$ 89</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span class="flex items-center gap-3"><span class="h-6 w-6 rounded-full bg-amber/20 text-amber grid place-items-center text-xs">⚠</span> Notebook Dell</span>
+                <span class="text-slate-300">R$ 3.200</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span class="flex items-center gap-3"><span class="h-6 w-6 rounded-full bg-mint/20 text-mint grid place-items-center text-xs">✓</span> PS5 Controller</span>
+                <span class="text-mint">R$ 420</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span class="flex items-center gap-3"><span class="h-6 w-6 rounded-full bg-coral/20 text-coral grid place-items-center text-xs">✕</span> Smartwatch Garmin</span>
+                <span class="text-coral">R$ 2.100</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- Gastos por categoria -->
+        <section class="rounded-2xl bg-card border border-stroke p-6">
+          <p class="font-display font-semibold text-white mb-5">Gastos por categoria</p>
+          <div class="space-y-3 text-sm">
+            <div class="flex items-center gap-4">
+              <span class="w-24 text-muted">Alimentação</span>
+              <div class="flex-1 h-2.5 rounded-full bg-stroke overflow-hidden"><div class="h-full rounded-full bg-mint grow-bar" style="width:35%"></div></div>
+              <span class="w-10 text-right text-mint">35%</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <span class="w-24 text-muted">Lazer</span>
+              <div class="flex-1 h-2.5 rounded-full bg-stroke overflow-hidden"><div class="h-full rounded-full bg-sky-400 grow-bar" style="width:22%"></div></div>
+              <span class="w-10 text-right text-sky-400">22%</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <span class="w-24 text-muted">Vestuário</span>
+              <div class="flex-1 h-2.5 rounded-full bg-stroke overflow-hidden"><div class="h-full rounded-full bg-amber grow-bar" style="width:18%"></div></div>
+              <span class="w-10 text-right text-amber">18%</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <span class="w-24 text-muted">Tech</span>
+              <div class="flex-1 h-2.5 rounded-full bg-stroke overflow-hidden"><div class="h-full rounded-full bg-coral grow-bar" style="width:15%"></div></div>
+              <span class="w-10 text-right text-coral">15%</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <span class="w-24 text-muted">Outros</span>
+              <div class="flex-1 h-2.5 rounded-full bg-stroke overflow-hidden"><div class="h-full rounded-full bg-slate-500 grow-bar" style="width:10%"></div></div>
+              <span class="w-10 text-right text-slate-400">10%</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
